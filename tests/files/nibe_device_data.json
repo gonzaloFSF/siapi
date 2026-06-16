@@ -1,0 +1,296 @@
+[
+	{
+		"category": "NIBE S1255-12 CU EM 3X400V",
+		"parameterId": "4",
+		"parameterName": "Outdoor temperature",
+		"parameterUnit": "\\u00b0C",
+		"writable": false,
+		"timestamp": "2025-09-17T14:55:10+00:00",
+		"value": 15.7,
+		"strVal": "15.7\\u00b0C",
+		"smartHomeCategories": [
+			"sh-outdoorTemp"
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	},
+	{
+		"category": "NIBE S1255-12 CU EM 3X400V",
+		"parameterId": "8",
+		"parameterName": "Supply line (BT2)",
+		"parameterUnit": "\\u00b0C",
+		"writable": false,
+		"timestamp": "2025-09-17T15:20:17+00:00",
+		"value": 27.3,
+		"strVal": "27.3\\u00b0C",
+		"smartHomeCategories": [
+			"sh-supplyTemp"
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	},
+	{
+		"category": "NIBE S1255-12 CU EM 3X400V",
+		"parameterId": "10",
+		"parameterName": "Return line (BT3)",
+		"parameterUnit": "\\u00b0C",
+		"writable": false,
+		"timestamp": "2025-09-17T15:20:15+00:00",
+		"value": 27.1,
+		"strVal": "27.1\\u00b0C",
+		"smartHomeCategories": [
+			"sh-returnTemp"
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	},
+	{
+		"category": "NIBE S1255-12 CU EM 3X400V",
+		"parameterId": "54",
+		"parameterName": "Average temper\\u00adature (BT1)",
+		"parameterUnit": "\\u00b0C",
+		"writable": false,
+		"timestamp": "2025-09-17T12:50:22+00:00",
+		"value": 12.9,
+		"strVal": "12.9\\u00b0C",
+		"smartHomeCategories": [
+			"sh-outdoorTemp"
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	},
+	{
+		"category": "NIBE S1255-12 CU EM 3X400V",
+		"parameterId": "1708",
+		"parameterName": "Calcu\\u00adlated supply climate system 1",
+		"parameterUnit": "\\u00b0C",
+		"writable": false,
+		"timestamp": "2025-09-17T15:12:14+00:00",
+		"value": 29.5,
+		"strVal": "29.5\\u00b0C",
+		"smartHomeCategories": [
+			"sh-supplyTemp"
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	},
+	{
+		"category": "NIBE S1255-12 CU EM 3X400V",
+		"parameterId": "3671",
+		"parameterName": "Offset heating",
+		"parameterUnit": "",
+		"writable": true,
+		"timestamp": "2025-09-17T15:09:02+00:00",
+		"value": 3.0,
+		"strVal": "3",
+		"smartHomeCategories": [
+			"sh-indoorSpOffsHeat"
+		],
+		"minValue": -10.0,
+		"maxValue": 10.0,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "1",
+		"zoneId": null
+	},
+	{
+		"category": "NIBE S1255-12 CU EM 3X400V",
+		"parameterId": "22130",
+		"parameterName": "Instant\\u00adaneous used power",
+		"parameterUnit": "W",
+		"writable": false,
+		"timestamp": "2025-09-17T15:04:09+00:00",
+		"value": 24.0,
+		"strVal": "24W",
+		"smartHomeCategories": [
+
+		],
+		"minValue": 0.0,
+		"maxValue": 9999999.0,
+		"stepValue": 10.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "1",
+		"zoneId": null
+	},
+	{
+		"category": "Energy measure\\u00adment",
+		"parameterId": "25154",
+		"parameterName": "Energy log - Pro\\u00adduced energy for heating over the past hour",
+		"parameterUnit": "kWh",
+		"writable": false,
+		"timestamp": "2025-09-17T15:00:08+00:00",
+		"value": 0.08,
+		"strVal": "0.08kWh",
+		"smartHomeCategories": [
+
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.01",
+		"zoneId": null
+	},
+	{
+		"category": "Energy measure\\u00adment",
+		"parameterId": "25155",
+		"parameterName": "Energy log - Pro\\u00adduced energy for hot water over the past hour",
+		"parameterUnit": "kWh",
+		"writable": false,
+		"timestamp": "2025-09-17T09:00:09+00:00",
+		"value": 0.0,
+		"strVal": "0kWh",
+		"smartHomeCategories": [
+
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.01",
+		"zoneId": null
+	},
+	{
+		"category": "Energy measure\\u00adment",
+		"parameterId": "25158",
+		"parameterName": "Energy log - Used energy for heating over the past hour",
+		"parameterUnit": "kWh",
+		"writable": false,
+		"timestamp": "2025-09-17T15:00:08+00:00",
+		"value": 0.02,
+		"strVal": "0.02kWh",
+		"smartHomeCategories": [
+
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.01",
+		"zoneId": null
+	},
+	{
+		"category": "Energy measure\\u00adment",
+		"parameterId": "25159",
+		"parameterName": "Energy log - Used energy for hot water over the past hour",
+		"parameterUnit": "kWh",
+		"writable": false,
+		"timestamp": "2025-09-17T09:00:09+00:00",
+		"value": 0.0,
+		"strVal": "0kWh",
+		"smartHomeCategories": [
+
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.01",
+		"zoneId": null
+	},
+	{
+		"category": "Heat meter",
+		"parameterId": "27378",
+		"parameterName": "Heating, com\\u00adpressor only",
+		"parameterUnit": "kWh",
+		"writable": false,
+		"timestamp": "2025-09-17T15:03:34+00:00",
+		"value": 83297.8,
+		"strVal": "83297.8kWh",
+		"smartHomeCategories": [
+			"sh-energyMetered"
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	},
+	{
+		"category": "Heat meter",
+		"parameterId": "27379",
+		"parameterName": "Hot water, com\\u00adpressor only",
+		"parameterUnit": "kWh",
+		"writable": false,
+		"timestamp": "2025-09-17T07:52:33+00:00",
+		"value": 12657.2,
+		"strVal": "12657.2kWh",
+		"smartHomeCategories": [
+			"sh-energyMetered"
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	},
+	{
+		"category": "Energy measure\\u00adment",
+		"parameterId": "28393",
+		"parameterName": "Tot. consumption",
+		"parameterUnit": "kWh",
+		"writable": false,
+		"timestamp": "2025-09-17T07:02:04+00:00",
+		"value": 22364.3,
+		"strVal": "22364.3kWh",
+		"smartHomeCategories": [
+
+		],
+		"minValue": null,
+		"maxValue": null,
+		"stepValue": 1.0,
+		"enumValues": [
+
+		],
+		"scaleValue": "0.1",
+		"zoneId": null
+	}
+]

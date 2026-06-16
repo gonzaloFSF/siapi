@@ -1,0 +1,182 @@
+[
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "0",
+        "parameterName": "flow",
+        "parameterUnit": "\\u00b0C",
+        "writable": false,
+        "timestamp": "2026-01-22T18:01:41+00:00",
+        "value": 27.8,
+        "strVal": "27.8\\u00b0C",
+        "smartHomeCategories": [],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1.0,
+        "enumValues": [],
+        "scaleValue": "0.1",
+        "zoneId": null
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "1",
+        "parameterName": "return",
+        "parameterUnit": "\\u00b0C",
+        "writable": false,
+        "timestamp": "2026-01-22T17:38:46+00:00",
+        "value": 23.7,
+        "strVal": "23.7\\u00b0C",
+        "smartHomeCategories": [
+            "sh-returnTemp"
+        ],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1.0,
+        "enumValues": [],
+        "scaleValue": "0.1",
+        "zoneId": null
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "2",
+        "parameterName": "return target",
+        "parameterUnit": "\\u00b0C",
+        "writable": false,
+        "timestamp": "2026-01-22T17:56:42+00:00",
+        "value": 23.9,
+        "strVal": "23.9\\u00b0C",
+        "smartHomeCategories": [],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1.0,
+        "enumValues": [],
+        "scaleValue": "0.1",
+        "zoneId": null
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "5",
+        "parameterName": "outdoor temp.",
+        "parameterUnit": "\\u00b0C",
+        "writable": false,
+        "timestamp": "2026-01-22T17:47:44+00:00",
+        "value": 3.1,
+        "strVal": "3.1\\u00b0C",
+        "smartHomeCategories": [
+            "sh-outdoorTemp"
+        ],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1.0,
+        "enumValues": [],
+        "scaleValue": "0.1",
+        "zoneId": null
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "7",
+        "parameterName": "DHW target",
+        "parameterUnit": "\\u00b0C",
+        "writable": false,
+        "timestamp": "2026-01-20T19:51:53+00:00",
+        "value": 53.1,
+        "strVal": "53.1\\u00b0C",
+        "smartHomeCategories": [],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1.0,
+        "enumValues": [],
+        "scaleValue": "0.1",
+        "zoneId": null
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "5001",
+        "parameterName": "temperature + -",
+        "parameterUnit": "\\u00b0C",
+        "writable": true,
+        "timestamp": "2026-01-21T22:10:44+00:00",
+        "value": 0.0,
+        "strVal": "0\\u00b0C",
+        "smartHomeCategories": [],
+        "minValue": -50.0,
+        "maxValue": 50.0,
+        "stepValue": 5.0,
+        "enumValues": [],
+        "scaleValue": "0.1",
+        "zoneId": null
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "40004",
+        "parameterName": "current room temp.",
+        "parameterUnit": "\\u00b0C",
+        "writable": false,
+        "timestamp": "2026-01-22T17:56:42+00:00",
+        "value": 20.2,
+        "strVal": "20.2\\u00b0C",
+        "smartHomeCategories": [
+            "sh-indoorTemp"
+        ],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1.0,
+        "enumValues": [],
+        "scaleValue": "0.1",
+        "zoneId": "40002"
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "25008",
+        "parameterName": "Mode MC1 heating",
+        "parameterUnit": "",
+        "writable": true,
+        "timestamp": "2025-05-21T07:46:09+00:00",
+        "value": 0,
+        "strVal": "Off",
+        "smartHomeCategories": [],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1,
+        "enumValues": [
+            {
+                "value": "0",
+                "text": "Off",
+                "icon": ""
+            },
+            {
+                "value": "1",
+                "text": "Setpoint",
+                "icon": ""
+            },
+            {
+                "value": "2",
+                "text": "Offset",
+                "icon": ""
+            },
+            {
+                "value": "3",
+                "text": "Level",
+                "icon": ""
+            }
+        ],
+        "scaleValue": "1",
+        "zoneId": null
+    },
+    {
+        "category": "Text not found: id[], fw[ait-V3], lang[en-US]",
+        "parameterId": "40011",
+        "parameterName": "MAC",
+        "parameterUnit": "",
+        "writable": false,
+        "timestamp": "2026-01-19T14:32:50+00:00",
+        "value": "00-00-00-00-00-00",
+        "strVal": "00-00-00-00-00-00",
+        "smartHomeCategories": [],
+        "minValue": null,
+        "maxValue": null,
+        "stepValue": 1.0,
+        "enumValues": [],
+        "scaleValue": "1",
+        "zoneId": null
+    }
+]

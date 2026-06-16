@@ -1,0 +1,40 @@
+{
+    "id": "U00000000000000-0000-0000-0000-000000000000",
+    "connectionState": "Connected",
+    "firmware": {
+        "currentFwVersion": "2.18.5",
+        "desiredFwVersion": "4.1.5"
+    },
+    "product": {
+        "serialNumber": "000000000000",
+        "name": "NIBE S1255-12 R EM 1X230V"
+    },
+    "availableFeatures": {
+        "settings": true,
+        "reboot": true,
+        "forcesync": true,
+        "forceUpdate": true,
+        "requestUpdate": false,
+        "resetAlarm": true,
+        "triggerEvent": true,
+        "getMenu": true,
+        "getMenuChain": true,
+        "getGuideQuestion": true,
+        "sendHaystack": true,
+        "setSmartMode": true,
+        "setAidMode": true,
+        "getZones": true,
+        "processIntent": true,
+        "boostHotWater": false,
+        "boostVentilation": false,
+        "getScheduleConfig": true,
+        "getScheduleModes": true,
+        "getScheduleWeekly": true,
+        "getScheduleVacation": false,
+        "setScheduleModes": true,
+        "setScheduleWeekly": true,
+        "setScheduleOverride": true,
+        "setScheduleVacation": false,
+        "setVentilationMode": false
+    }
+}

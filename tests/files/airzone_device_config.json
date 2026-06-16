@@ -1,0 +1,209 @@
+{
+	"isConnected": true,
+	"connection_date": "2024-01-18T09:29:11.173Z",
+	"disconnection_date": "2024-01-18T09:27:34.734Z",
+	"ws_connected": true,
+	"machineready": true,
+	"errors": [
+
+	],
+	"aq_present": false,
+	"aq_sensor": false,
+	"aq_vmc": null,
+	"aq_vent_const": null,
+	"aq_min_voltage_conf": null,
+	"aq_min_voltage_values": [
+
+	],
+	"aq_max_voltage_conf": null,
+	"aq_max_voltage_values": [
+
+	],
+	"aq_heat_delta_values": [
+
+	],
+	"aq_heat_delta_conf": null,
+	"aq_cool_delta_values": [
+
+	],
+	"aq_cool_delta_conf": null,
+	"aq_hum_weight": null,
+	"aq_co2_weight": null,
+	"aq_tvoc_weight": null,
+	"aq_pm10_weight": null,
+	"aq_pm2_5_weight": null,
+	"aq_temp_weight": null,
+	"aq_hum_low_thres_gm": null,
+	"aq_hum_low_thres_mb": null,
+	"aq_hum_high_thres_gm": null,
+	"aq_hum_high_thres_mb": null,
+	"aq_hum_thres_range_min": null,
+	"aq_hum_thres_range_max": null,
+	"aq_hum_thres_range_step": null,
+	"aq_co2_thres_gm": null,
+	"aq_co2_thres_mb": null,
+	"aq_co2_thres_range_min": null,
+	"aq_co2_thres_range_max": null,
+	"aq_co2_thres_range_step": null,
+	"aq_pm2_5_thres_mb": null,
+	"aq_pm2_5_thres_gm": null,
+	"aq_pm2_5_thres_range_min": null,
+	"aq_pm2_5_thres_range_max": null,
+	"aq_pm2_5_thres_range_step": null,
+	"aq_pm10_thres_gm": null,
+	"aq_pm10_thres_mb": null,
+	"aq_pm10_thres_range_min": null,
+	"aq_pm10_thres_range_max": null,
+	"aq_pm10_thres_range_step": null,
+	"aq_tvoc_thres_gm": null,
+	"aq_tvoc_thres_mb": null,
+	"aq_tvoc_thres_range_min": null,
+	"aq_tvoc_thres_range_max": null,
+	"aq_tvoc_thres_range_step": null,
+	"aq_sensor_fw": null,
+	"aq_sensor_reset_factory": null,
+	"warnings": [
+
+	],
+	"aq_box_fw": null,
+	"aq_high_conf": null,
+	"aq_low_conf": null,
+	"range_aq_high_max": [
+
+	],
+	"range_aq_high_min": [
+
+	],
+	"range_aq_low_max": [
+
+	],
+	"range_aq_low_min": [
+
+	],
+	"fallback_conf": null,
+	"fallback_values": [
+
+	],
+	"manufacturer": {
+		"_id": 34,
+		"text": "Panasonic Aquarea"
+	},
+	"autochange_diff_temp_conf": null,
+	"autochange_diff_temp_values": [
+
+	],
+	"autochange_time_conf": null,
+	"autochange_time_values": [
+
+	],
+	"dualsp_auto_conf": null,
+	"manuf_allows_local_temp_ee": false,
+	"manuf_working_local_temp_ee": false,
+	"heating_available": false,
+	"max_heat_setpoint": null,
+	"max_heat_setpoint_values": [
+
+	],
+	"cooling_available": false,
+	"min_cold_setpoint": null,
+	"min_cold_setpoint_values": [
+
+	],
+	"mode_available": [
+		1,
+		2,
+		3
+	],
+	"range_sp_auto_air_max": {
+		"celsius": 75,
+		"fah": 167
+	},
+	"range_sp_auto_air_min": {
+		"celsius": 20,
+		"fah": 68
+	},
+	"range_sp_cool_air_max": {
+		"celsius": 20,
+		"fah": 68
+	},
+	"range_sp_cool_air_min": {
+		"celsius": 5,
+		"fah": 41
+	},
+	"range_sp_hot_air_max": {
+		"celsius": 60,
+		"fah": 140
+	},
+	"range_sp_hot_air_min": {
+		"celsius": 20,
+		"fah": 68
+	},
+	"step": {
+		"fah": 1,
+		"celsius": 1
+	},
+	"tai_temp": {
+		"celsius": 21,
+		"fah": 70
+	},
+	"work_temp": {
+		"celsius": null,
+		"fah": null
+	},
+	"local_temp": null,
+	"is_tai_conf": true,
+	"units": 0,
+	"return_water_temp": {
+		"celsius": 22.5,
+		"fah": 73
+	},
+	"ext_temp": {
+		"celsius": 15,
+		"fah": 59
+	},
+	"total_energy_consumpt_metering": null,
+	"total_energy_gen_heat": null,
+	"total_energy_gen_cool": null,
+	"total_energy_gen_acs": null,
+	"total_energy_produced": null,
+	"total_consumpt_hp": null,
+	"consumpt_electric_heat_resistor": null,
+	"consumpt_electric_acs_resistor": null,
+	"consumpt_comp_heat": null,
+	"consumpt_comp_cool": null,
+	"consumpt_comp_acs": null,
+	"total_energy_consumpt": null,
+	"actual_energy_gen_heat": null,
+	"actual_energy_gen_cool": null,
+	"actual_energy_gen_acs": null,
+	"actual_energy_gen_pv": null,
+	"actual_consumpt_hp": null,
+	"actual_consumpt_total_building": null,
+	"disch_comp_temp_ue": {
+		"celsius": 14,
+		"fah": 57
+	},
+	"consumption_ue": 0,
+	"exp_valv_ue": 480,
+	"gas_pipe_temp_iu": {
+		"celsius": 14,
+		"fah": 57
+	},
+	"pc_ue": 1.17,
+	"timer": {
+		"value": 0,
+		"count": 0,
+		"action": {
+
+		}
+	},
+	"timer_values": [
+		0,
+		30,
+		60,
+		90
+	],
+	"aq_priority": null,
+	"aq_leds_active": null,
+	"leds_active": true
+}

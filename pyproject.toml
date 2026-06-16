@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siapi"
+version = "0.24.0"
+description = "Heat pump and flow-control device integrations API."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "Integrations Team" }]
+dependencies = [
+  "jmespath==1.0.1",
+  "requests",
+  "dynaconf",
+]
+
+[project.optional-dependencies]
+tests = [
+  "pytest==6.2.5",
+  "pytest-xdist==2.5.0",
+  "responses==0.23.3",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["siapi*"]

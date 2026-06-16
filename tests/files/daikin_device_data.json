@@ -1,0 +1,837 @@
+{
+	"embeddedId": "123459999",
+	"timestamp": "2018-11-13T20:20:39.000Z",
+	"id": "507f1f77bcf86cd799439011",
+	"managementPoints": [
+		{
+			"embeddedId": "0",
+			"name": {
+				"settable": true,
+				"maxLength": 64,
+				"value": "My Gateway"
+			},
+			"macAddress": {
+				"settable": false,
+				"value": "00:23:7e:f8:26:4e"
+			},
+			"firmwareVersion": {
+				"settable": false,
+				"value": "436CC038000"
+			},
+			"serialNumber": {
+				"settable": false,
+				"value": "165000014"
+			},
+			"modelInfo": {
+				"settable": false,
+				"value": "BRP069A62"
+			},
+			"firmwareUpdateStatus": {
+				"settable": false,
+				"values": [
+					"in-progress",
+					"succeeded"
+				],
+				"value": "in-progress"
+			},
+			"firmwareUpdate": {
+				"settable": false,
+				"value": {
+					"id": "507f1f77bcf86cd799439011",
+					"version": "436CC038000",
+					"type": "blocking",
+					"description": "Lorem ipsum"
+				}
+			},
+			"ipAddress": {
+				"settable": false,
+				"value": "192.168.0.1"
+			},
+			"managementPointType": "gateway",
+			"managementPointCategory": "secondary"
+		},
+		{
+			"name": {
+				"settable": true,
+				"maxLength": 64,
+				"value": "My Living Room"
+			},
+			"holidayMode": {
+				"settable": true,
+				"ref": "#holidayMode",
+				"value": {
+					"startDate": "2018-11-13",
+					"enabled": true,
+					"endDate": "2019-11-15"
+				}
+			},
+			"schedule": {
+				"settable": true,
+				"ref": "#schedule",
+				"value": {
+					"currentMode": {
+						"settable": false,
+						"values": [
+							"heating",
+							"cooling"
+						],
+						"name": "currentMode",
+						"value": "heating"
+					},
+					"nextAction": {
+						"roomTemperature": 16,
+						"operationMode": "cooling",
+						"actionPeriod": "monday",
+						"startTime": "10:10:00"
+					},
+					"modes": {
+						"cooling": {
+							"currentSchedule": {
+								"settable": true,
+								"values": [
+									"0",
+									"1"
+								],
+								"name": "currentSchedule",
+								"value": "0"
+							},
+							"schedules": {
+								"0": {
+									"meta": {
+										"isReadOnly": true,
+										"actionPeriods": [
+											"monday",
+											"tuesday",
+											"wednesday",
+											"thursday",
+											"friday",
+											"saturday",
+											"sunday"
+										]
+									},
+									"actions": {
+										"monday": {
+											"10:10:00": {
+												"roomTemperature": 16
+											},
+											"12:10:00": {
+												"roomTemperature": 14
+											},
+											"20:40:00": {
+												"roomTemperature": 16
+											}
+										},
+										"tuesday": {
+											"12:10:00": {
+												"roomTemperature": 20
+											}
+										}
+									},
+									"name": {
+										"settable": false,
+										"name": "name",
+										"value": "althermaClimateControlCooling1"
+									}
+								},
+								"1": {
+									"meta": {
+										"isReadOnly": true,
+										"actionPeriods": [
+											"monday",
+											"tuesday",
+											"wednesday",
+											"thursday",
+											"friday",
+											"saturday",
+											"sunday"
+										]
+									},
+									"actions": {
+										"monday": {
+											"10:10:00": {
+												"roomTemperature": 16
+											},
+											"12:10:00": {
+												"roomTemperature": 14
+											},
+											"20:40:00": {
+												"roomTemperature": 16
+											}
+										},
+										"tuesday": {
+											"12:10:00": {
+												"roomTemperature": 20
+											}
+										}
+									},
+									"name": {
+										"settable": false,
+										"name": "name",
+										"value": "althermaClimateControlCooling2"
+									}
+								}
+							},
+							"enabled": {
+								"settable": false,
+								"name": "enabled",
+								"value": true
+							},
+							"meta": {
+								"maxActionsPerActionPeriod": 6,
+								"consecutiveActionsAllowed": true,
+								"actionTypes": {
+									"roomTemperature": {
+										"name": "roomTemperature",
+										"stepValue": 1,
+										"settable": false,
+										"minValue": 5,
+										"maxValue": 30
+									}
+								},
+								"minIntervalBetweenActions": "00:10:00",
+								"maxSchedules": 3
+							}
+						},
+						"heating": {
+							"currentSchedule": {
+								"settable": true,
+								"values": [
+									"0",
+									"1",
+									"2"
+								],
+								"name": "currentSchedule",
+								"value": "0"
+							},
+							"schedules": {
+								"1": {
+									"meta": {
+										"isReadOnly": false,
+										"actionPeriods": [
+											"monday",
+											"tuesday",
+											"wednesday",
+											"thursday",
+											"friday",
+											"saturday",
+											"sunday"
+										]
+									},
+									"actions": {
+										"monday": {
+											"10:10:00": {
+												"roomTemperature": 16
+											},
+											"12:10:00": {
+												"roomTemperature": 16
+											},
+											"20:40:00": {
+												"roomTemperature": 16
+											}
+										},
+										"tuesday": {
+											"12:10:00": {
+												"roomTemperature": 16
+											}
+										}
+									},
+									"name": {
+										"settable": false,
+										"name": "name",
+										"value": "althermaClimateControl1"
+									}
+								},
+								"0": {
+									"meta": {
+										"isReadOnly": false,
+										"actionPeriods": [
+											"monday",
+											"tuesday",
+											"wednesday",
+											"thursday",
+											"friday",
+											"saturday",
+											"sunday"
+										]
+									},
+									"actions": {
+										"monday": {
+											"10:10:00": {
+												"roomTemperature": 16
+											},
+											"12:10:00": {
+												"roomTemperature": 16
+											}
+										},
+										"tuesday": {
+											"12:10:00": {
+												"roomTemperature": 16
+											}
+										}
+									},
+									"name": {
+										"settable": false,
+										"name": "name",
+										"value": "althermaClimateControl0"
+									}
+								},
+								"2": {
+									"meta": {
+										"isReadOnly": true,
+										"actionPeriods": [
+											"monday",
+											"tuesday",
+											"wednesday",
+											"thursday",
+											"friday",
+											"saturday",
+											"sunday"
+										]
+									},
+									"actions": {
+										"wednesday": {
+											"10:10:00": {
+												"roomTemperature": 16
+											},
+											"12:10:00": {
+												"roomTemperature": 16
+											},
+											"20:40:00": {
+												"roomTemperature": 16
+											}
+										},
+										"thursday": {
+											"12:10:00": {
+												"roomTemperature": 16
+											}
+										},
+										"friday": {
+											"12:10:00": {
+												"roomTemperature": 16
+											}
+										}
+									},
+									"name": {
+										"settable": false,
+										"name": "name",
+										"value": "althermaClimateControl2"
+									}
+								}
+							},
+							"enabled": {
+								"settable": false,
+								"name": "enabled",
+								"value": false
+							},
+							"meta": {
+								"maxActionsPerActionPeriod": 6,
+								"consecutiveActionsAllowed": true,
+								"actionTypes": {
+									"roomTemperature": {
+										"name": "roomTemperature",
+										"stepValue": 1,
+										"settable": false,
+										"minValue": 20,
+										"maxValue": 30
+									}
+								},
+								"minIntervalBetweenActions": "00:10:00",
+								"maxSchedules": 3
+							}
+						}
+					}
+				}
+			},
+			"heatupMode": {
+				"settable": true,
+				"values": [
+					"reheatOnly",
+					"reheatSchedule",
+					"scheduleOnly",
+					"scheduledReheat"
+				],
+				"value": "reheatOnly"
+			},
+			"embeddedId": "1",
+			"setpointMode": {
+				"settable": false,
+				"values": [
+					"weatherDependent",
+					"fixed",
+					"weatherDependentHeatingFixedCooling"
+				],
+				"value": "fixed"
+			},
+			"managementPointSubType": "mainZone",
+			"isHolidayModeActive": {
+				"settable": false,
+				"value": true
+			},
+			"operationMode": {
+				"settable": true,
+				"values": [
+					"heating",
+					"cooling",
+					"auto"
+				],
+				"value": "heating"
+			},
+			"controlMode": {
+				"settable": true,
+				"values": [
+					"roomTemperature",
+					"leavingWaterTemperature",
+					"externalRoomTemperature"
+				],
+				"value": "leavingWaterTemperature"
+			},
+			"isPowerfulModeActive": {
+				"settable": false,
+				"value": true
+			},
+			"sensoryData": {
+				"settable": false,
+				"ref": "#sensoryData",
+				"value": {
+					"roomTemperature": {
+						"settable": false,
+						"value": 20
+					},
+					"outdoorTemperature": {
+						"settable": false,
+						"value": 25
+					},
+					"leavingWaterTemperature": {
+						"settable": false,
+						"value": 12
+					}
+				}
+			},
+			"managementPointType": "climateControl",
+			"consumptionData": {
+				"settable": false,
+				"ref": "#consumptionData",
+				"value": {
+					"electrical": {
+						"cooling": {
+							"w": [
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130,
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130
+							],
+							"d": [
+								null,
+								null,
+								null,
+								1,
+								2,
+								0,
+								2,
+								3,
+								0,
+								1,
+								1,
+								1,
+								1,
+								2,
+								1,
+								1,
+								2,
+								3,
+								1,
+								5,
+								7,
+								1,
+								2,
+								null
+							],
+							"m": [
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								264
+							]
+						},
+						"heating": {
+							"w": [
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130,
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130
+							],
+							"d": [
+								null,
+								null,
+								null,
+								1,
+								2,
+								0,
+								2,
+								3,
+								0,
+								1,
+								1,
+								1,
+								1,
+								2,
+								1,
+								1,
+								2,
+								3,
+								1,
+								5,
+								7,
+								1,
+								2,
+								null
+							],
+							"m": [
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								264
+							]
+						},
+						"unit": "kWh"
+					},
+					"gas": {
+						"cooling": {
+							"w": [
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130,
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130
+							],
+							"d": [
+								null,
+								null,
+								null,
+								1,
+								2,
+								0,
+								2,
+								3,
+								0,
+								1,
+								1,
+								1,
+								1,
+								2,
+								1,
+								1,
+								2,
+								3,
+								1,
+								5,
+								7,
+								1,
+								2,
+								null
+							],
+							"m": [
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								264
+							]
+						},
+						"heating": {
+							"w": [
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130,
+								null,
+								null,
+								null,
+								null,
+								100,
+								30,
+								130
+							],
+							"d": [
+								null,
+								null,
+								null,
+								1,
+								2,
+								0,
+								2,
+								3,
+								0,
+								1,
+								1,
+								1,
+								1,
+								2,
+								1,
+								1,
+								2,
+								3,
+								1,
+								5,
+								7,
+								1,
+								2,
+								null
+							],
+							"m": [
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								null,
+								264
+							]
+						},
+						"unit": "kWh"
+					}
+				}
+			},
+			"temperatureControl": {
+				"settable": true,
+				"ref": "#temperatureControl",
+				"value": {
+					"operationModes": {
+						"cooling": {
+							"setpoints": {
+								"roomTemperature": {
+									"settable": true,
+									"minValue": 20,
+									"maxValue": 30,
+									"value": 25
+								},
+								"leavingWaterTemperature": {
+									"settable": false,
+									"minValue": 20,
+									"maxValue": 30,
+									"value": 21
+								},
+								"calculatedLeavingWaterTemperature": {
+									"settable": false,
+									"minValue": 10,
+									"maxValue": 65,
+									"value": 50
+								}
+							}
+						},
+						"heating": {
+							"setpoints": {
+								"roomTemperature": {
+									"settable": true,
+									"minValue": 20,
+									"maxValue": 30,
+									"value": 25
+								},
+								"leavingWaterTemperature": {
+									"settable": false,
+									"minValue": 20,
+									"maxValue": 30,
+									"value": 21
+								},
+								"calculatedLeavingWaterTemperature": {
+									"settable": false,
+									"minValue": 10,
+									"maxValue": 65,
+									"value": 50
+								}
+							}
+						},
+						"auto": {
+							"setpoints": {
+								"roomTemperature": {
+									"settable": true,
+									"minValue": 20,
+									"maxValue": 30,
+									"value": 25
+								},
+								"calculatedLeavingWaterTemperature": {
+									"settable": false,
+									"minValue": 10,
+									"maxValue": 65,
+									"value": 50
+								}
+							}
+						}
+					}
+				}
+			},
+			"onOffMode": {
+				"settable": true,
+				"values": [
+					"on",
+					"off"
+				],
+				"value": "on"
+			},
+			"powerfulMode": {
+				"settable": true,
+				"values": [
+					"on",
+					"off"
+				],
+				"value": "on"
+			},
+			"managementPointCategory": "primary"
+		},
+		{
+			"embeddedId": "2",
+			"sensoryData": {
+				"settable": false,
+				"ref": "#sensoryData",
+				"value": {
+					"tankTemperature": {
+						"settable": false,
+						"value": 40
+					}
+				}
+			},
+			"managementPointType": "domesticHotWaterTank",
+			"managementPointCategory": "primary"
+		},
+		{
+			"embeddedId": "3",
+			"softwareVersion": {
+				"settable": false,
+				"value": "ID66F2"
+			},
+			"modelInfo": {
+				"settable": false,
+				"value": "EHVH08S18CB3V"
+			},
+			"managementPointType": "indoorUnitHydro",
+			"managementPointCategory": "secondary"
+		},
+		{
+			"embeddedId": "4",
+			"softwareVersion": {
+				"settable": false,
+				"value": "ID0000"
+			},
+			"managementPointType": "outdoorUnit",
+			"managementPointCategory": "secondary"
+		},
+		{
+			"embeddedId": "5",
+			"managementPointType": "userInterface",
+			"managementPointCategory": "secondary"
+		}
+	],
+	"deviceModel": "Altherma",
+	"isCloudConnectionUp": {
+		"settable": false,
+		"value": true
+	}
+}

@@ -1,0 +1,415 @@
+{
+	"isok": true,
+	"data": {
+		"devices_status": {
+			"aabbccdd0001": {
+				"code": "SNSW-001X16EU",
+				"input:0": {
+					"id": 0,
+					"state": false
+				},
+				"ts": 1729081021.73,
+				"id": "aabbccdd0001",
+				"_updated": "2024-10-16 12:17:02",
+				"serial": -4771.08745892448,
+				"ws": {
+					"connected": false
+				},
+				"mqtt": {
+					"connected": false
+				},
+				"wifi": {
+					"sta_ip": "192.168.0.19",
+					"status": "got ip",
+					"ssid": "test-wifi-network",
+					"rssi": -54
+				},
+				"sys": {
+					"available_updates": {
+						"stable": {
+							"version": "1.3.3"
+						}
+					},
+					"mac": "AABBCCDD0001",
+					"restart_required": false,
+					"time": null,
+					"unixtime": null,
+					"uptime": 2,
+					"ram_size": 244892,
+					"ram_free": 142252,
+					"fs_size": 458752,
+					"fs_free": 159744,
+					"cfg_rev": 13,
+					"kvs_rev": 0,
+					"schedule_rev": 0,
+					"webhook_rev": 0
+				},
+				"cloud": {
+					"connected": true
+				},
+				"ble": [
+
+				],
+				"v_eve:0": {
+					"ev": "",
+					"ttl": -1,
+					"id": 0
+				},
+				"switch:0": {
+					"id": 0,
+					"temperature": {
+						"tC": 52,
+						"tF": 125.6
+					},
+					"source": "init",
+					"output": false
+				}
+			},
+			"aabbccdd0002": {
+				"code": "SNSW-001X16EU",
+				"input:0": {
+					"id": 0,
+					"state": false
+				},
+				"ts": 1729083432.67,
+				"id": "aabbccdd0002",
+				"_updated": "2024-10-16 12:57:12",
+				"serial": -1180.9634175327803,
+				"ws": {
+					"connected": false
+				},
+				"mqtt": {
+					"connected": false
+				},
+				"wifi": {
+					"sta_ip": "192.168.0.20",
+					"status": "got ip",
+					"ssid": "test-wifi-network",
+					"rssi": -52
+				},
+				"sys": {
+					"available_updates": {
+						"stable": {
+							"version": "1.3.3"
+						}
+					},
+					"mac": "AABBCCDD0002",
+					"restart_required": false,
+					"time": null,
+					"unixtime": null,
+					"uptime": 2,
+					"ram_size": 244896,
+					"ram_free": 142252,
+					"fs_size": 458752,
+					"fs_free": 159744,
+					"cfg_rev": 10,
+					"kvs_rev": 0,
+					"schedule_rev": 0,
+					"webhook_rev": 0
+				},
+				"cloud": {
+					"connected": true
+				},
+				"ble": [
+
+				],
+				"v_eve:0": {
+					"ev": "",
+					"ttl": -1,
+					"id": 0
+				},
+				"switch:0": {
+					"id": 0,
+					"temperature": {
+						"tC": 52.48,
+						"tF": 126.47
+					},
+					"source": "init",
+					"output": false
+				}
+			},
+			"aabbccdd0003": {
+				"code": "SNSW-001X16EU",
+				"input:0": {
+					"id": 0,
+					"state": false
+				},
+				"ts": 1729081193.78,
+				"id": "aabbccdd0003",
+				"_updated": "2024-10-16 12:19:53",
+				"serial": 599,
+				"ws": {
+					"connected": false
+				},
+				"mqtt": {
+					"connected": false
+				},
+				"wifi": {
+					"sta_ip": "192.168.0.24",
+					"status": "got ip",
+					"ssid": "test-wifi-network",
+					"rssi": -62
+				},
+				"sys": {
+					"available_updates": {
+						"stable": {
+							"version": "1.3.3"
+						}
+					},
+					"mac": "AABBCCDD0003",
+					"restart_required": false,
+					"time": "13:55",
+					"unixtime": 1729079729,
+					"uptime": 3,
+					"ram_size": 244852,
+					"ram_free": 141576,
+					"fs_size": 458752,
+					"fs_free": 159744,
+					"cfg_rev": 11,
+					"kvs_rev": 0,
+					"schedule_rev": 0,
+					"webhook_rev": 0
+				},
+				"cloud": {
+					"connected": true
+				},
+				"ble": [
+
+				],
+				"v_eve:0": {
+					"ev": "",
+					"ttl": -1,
+					"id": 0
+				},
+				"switch:0": {
+					"id": 0,
+					"temperature": {
+						"tC": 52.22,
+						"tF": 126
+					},
+					"source": "init",
+					"output": false
+				}
+			},
+			"aabbccdd0004": {
+				"code": "SNSW-001X16EU",
+				"input:0": {
+					"id": 0,
+					"state": false
+				},
+				"ts": 1729081580.72,
+				"id": "aabbccdd0004",
+				"_updated": "2024-10-16 12:26:20",
+				"serial": 939,
+				"ws": {
+					"connected": false
+				},
+				"mqtt": {
+					"connected": false
+				},
+				"wifi": {
+					"sta_ip": "192.168.0.23",
+					"status": "got ip",
+					"ssid": "test-wifi-network",
+					"rssi": -55
+				},
+				"sys": {
+					"available_updates": {
+						"stable": {
+							"version": "1.3.3"
+						}
+					},
+					"mac": "AABBCCDD0004",
+					"restart_required": false,
+					"time": "13:55",
+					"unixtime": 1729079729,
+					"uptime": 2,
+					"ram_size": 244864,
+					"ram_free": 141940,
+					"fs_size": 458752,
+					"fs_free": 159744,
+					"cfg_rev": 11,
+					"kvs_rev": 0,
+					"schedule_rev": 0,
+					"webhook_rev": 0
+				},
+				"cloud": {
+					"connected": true
+				},
+				"ble": [
+
+				],
+				"v_eve:0": {
+					"ev": "",
+					"ttl": -1,
+					"id": 0
+				},
+				"switch:0": {
+					"id": 0,
+					"temperature": {
+						"tC": 51.27,
+						"tF": 124.29
+					},
+					"source": "init",
+					"output": false
+				}
+			},
+			"aabbccdd0005": {
+				"code": "SNSW-001X16EU",
+				"input:0": {
+					"id": 0,
+					"state": false
+				},
+				"ts": 1729080930.77,
+				"id": "aabbccdd0005",
+				"_updated": "2024-10-16 12:15:30",
+				"serial": 750,
+				"ws": {
+					"connected": false
+				},
+				"mqtt": {
+					"connected": false
+				},
+				"wifi": {
+					"sta_ip": "192.168.0.21",
+					"status": "got ip",
+					"ssid": "test-wifi-network",
+					"rssi": -54
+				},
+				"sys": {
+					"available_updates": {
+						"stable": {
+							"version": "1.3.3"
+						}
+					},
+					"mac": "AABBCCDD0005",
+					"restart_required": false,
+					"time": "13:55",
+					"unixtime": 1729079729,
+					"uptime": 2,
+					"ram_size": 244860,
+					"ram_free": 141880,
+					"fs_size": 458752,
+					"fs_free": 159744,
+					"cfg_rev": 11,
+					"kvs_rev": 0,
+					"schedule_rev": 0,
+					"webhook_rev": 0
+				},
+				"cloud": {
+					"connected": true
+				},
+				"ble": [
+
+				],
+				"v_eve:0": {
+					"ev": "",
+					"ttl": -1,
+					"id": 0
+				},
+				"switch:0": {
+					"id": 0,
+					"temperature": {
+						"tC": 52.13,
+						"tF": 125.84
+					},
+					"source": "init",
+					"output": false
+				}
+			},
+			"aabbccdd0006": {
+				"eth": {
+					"ip": null
+				},
+				"ws": {
+					"connected": false
+				},
+				"em1:1": {
+					"id": 1,
+					"act_power": -1.9,
+					"aprt_power": 111.8,
+					"current": 0.456,
+					"freq": 49.9,
+					"pf": 0,
+					"voltage": 243.7,
+					"calibration": "factory"
+				},
+				"wifi": {
+					"sta_ip": "192.168.0.14",
+					"status": "got ip",
+					"ssid": "test-wifi-network",
+					"rssi": -43
+				},
+				"cloud": {
+					"connected": true
+				},
+				"switch:0": {
+					"id": 0,
+					"temperature": {
+						"tC": 44.85,
+						"tF": 112.74
+					},
+					"source": "init",
+					"output": false
+				},
+				"em1data:0": {
+					"id": 0,
+					"total_act_energy": 0,
+					"total_act_ret_energy": 0
+				},
+				"code": "SPEM-002CEBEU50",
+				"em1:0": {
+					"id": 0,
+					"act_power": 1.1,
+					"aprt_power": 4.9,
+					"current": 0.02,
+					"freq": 49.9,
+					"pf": 0,
+					"voltage": 243.6,
+					"calibration": "factory"
+				},
+				"em1data:1": {
+					"id": 1,
+					"total_act_energy": 460.9,
+					"total_act_ret_energy": 0.06
+				},
+				"_updated": "2024-10-16 14:46:05",
+				"serial": 8393,
+				"ts": 1729089964.27,
+				"id": "aabbccdd0006",
+				"modbus": [
+
+				],
+				"mqtt": {
+					"connected": false
+				},
+				"sys": {
+					"mac": "AABBCCDD0006",
+					"restart_required": false,
+					"time": "13:09",
+					"unixtime": 1729076986,
+					"uptime": 29,
+					"ram_size": 242556,
+					"ram_free": 106904,
+					"fs_size": 524288,
+					"fs_free": 192512,
+					"cfg_rev": 10,
+					"kvs_rev": 0,
+					"schedule_rev": 0,
+					"webhook_rev": 0,
+					"available_updates": {
+						"stable": {
+							"version": "1.3.3"
+						}
+					}
+				},
+				"ble": [
+
+				]
+			}
+		},
+		"pending_notifications": {
+
+		}
+	}
+}

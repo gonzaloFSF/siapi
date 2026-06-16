@@ -1,0 +1,10 @@
+version: "3.4"
+services:
+  siapi:
+    image: siapi
+    container_name: siapi
+    build:
+      context: .
+      dockerfile: ./docker/app/Dockerfile
+    entrypoint: bash
+  

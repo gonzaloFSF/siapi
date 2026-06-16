@@ -1,0 +1,133 @@
+{
+	"isConnected": true,
+	"connection_date": "2024-01-18T09:29:11.173Z",
+	"disconnection_date": "2024-01-18T09:27:34.734Z",
+	"ws_connected": true,
+	"machineready": true,
+	"errors": [
+
+	],
+	"timer": {
+		"value": 0,
+		"count": 0,
+		"action": {
+
+		}
+	},
+	"timer_values": [
+		0,
+		30,
+		60,
+		90
+	],
+	"aq_score": null,
+	"aq_pressure": null,
+	"aq_tvoc": null,
+	"aq_co2": null,
+	"aq_vent_mode": null,
+	"aq_vent_active": null,
+	"aq_vent_mode_values": [
+
+	],
+	"aqpm1_0": null,
+	"aqpm2_5": null,
+	"aqpm10": null,
+	"aq_quality": null,
+	"aq_present": false,
+	"airq": null,
+	"warnings": [
+
+	],
+	"aq_active": null,
+	"aq_mode_conf": null,
+	"aq_mode_values": [
+
+	],
+	"fallback_active": false,
+	"manufacturer": {
+		"_id": 34,
+		"text": "Panasonic Aquarea"
+	},
+	"power": false,
+	"autochange_diff_temp_conf": null,
+	"autochange_diff_temp_values": [
+
+	],
+	"double_sp": false,
+	"dualsp_auto_conf": null,
+	"mode": 3,
+	"auto_mode": null,
+	"mode_available": [
+		1,
+		2,
+		3
+	],
+	"range_sp_auto_air_max": {
+		"celsius": 75,
+		"fah": 167
+	},
+	"range_sp_auto_air_min": {
+		"celsius": 20,
+		"fah": 68
+	},
+	"range_sp_cool_air_max": {
+		"celsius": 20,
+		"fah": 68
+	},
+	"range_sp_cool_air_min": {
+		"celsius": 5,
+		"fah": 41
+	},
+	"range_sp_hot_air_max": {
+		"celsius": 60,
+		"fah": 140
+	},
+	"range_sp_hot_air_min": {
+		"celsius": 20,
+		"fah": 68
+	},
+	"step": {
+		"fah": 1,
+		"celsius": 1
+	},
+	"setpoint_air_auto": {
+		"celsius": 30,
+		"fah": 86
+	},
+	"active": false,
+	"air_active": false,
+	"setpoint_air_cool": {
+		"celsius": 10,
+		"fah": 50
+	},
+	"setpoint_air_heat": {
+		"celsius": 42,
+		"fah": 108
+	},
+	"ws_sched_available": false,
+	"tai_temp": {
+		"celsius": 21,
+		"fah": 70
+	},
+	"local_temp": {
+		"celsius": null,
+		"fah": null
+	},
+	"zone_work_temp": {
+		"celsius": null,
+		"fah": null
+	},
+	"is_tai_conf": true,
+	"tt_units": 0,
+	"speed_type": 0,
+	"ws_sched_calendar_available": false,
+	"range_air_max": {
+		"celsius": 30,
+		"fah": 86
+	},
+	"range_air_min": {
+		"celsius": 15,
+		"fah": 59
+	},
+	"aq_measuring": false
+}

@@ -1,0 +1,61 @@
+{
+	"thermostats": [
+		{
+			"id": "thermostat_1_3",
+			"setpoint": 18.000000000000004,
+			"humidity": 65,
+			"ambient_temperature": 18.055555555555557,
+			"external_temperature": 1802.611111111111,
+			"actuator_status": 0,
+			"name": "Habitaci\\u00f3n Principal",
+			"software_version": "12"
+		},
+		{
+			"id": "thermostat_1_4",
+			"setpoint": 18.000000000000004,
+			"humidity": 60,
+			"ambient_temperature": 17.88888888888889,
+			"external_temperature": 1802.611111111111,
+			"actuator_status": 1,
+			"name": "Dormitorio 1",
+			"software_version": "12"
+		},
+		{
+			"id": "thermostat_1_5",
+			"setpoint": 20.222222222222225,
+			"humidity": 52,
+			"ambient_temperature": 19.72222222222222,
+			"external_temperature": 1802.611111111111,
+			"actuator_status": 1,
+			"name": "Dormitorio 2",
+			"software_version": "12"
+		},
+		{
+			"id": "thermostat_1_6",
+			"setpoint": 20.222222222222225,
+			"humidity": 46,
+			"ambient_temperature": 20.166666666666668,
+			"external_temperature": 1802.611111111111,
+			"actuator_status": 1,
+			"name": "Salon/Comedor",
+			"software_version": "12"
+		},
+		{
+			"id": "thermostat_1_8",
+			"setpoint": 20.222222222222225,
+			"humidity": 50,
+			"ambient_temperature": 20.33333333333333,
+			"external_temperature": 1802.611111111111,
+			"actuator_status": 0,
+			"name": "Cocina",
+			"software_version": "12"
+		}
+	],
+	"controllers": [
+		{
+			"id": "controller_1",
+			"heat_curve": "10"
+		}
+	],
+	"heat_curve_status": "1"
+}
